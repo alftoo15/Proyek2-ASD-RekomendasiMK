@@ -1,9 +1,8 @@
-class Node {
-    Object data;
-    Node pointer; // Disesuaikan dengan slide (bukan 'next')
-    
-    Node(Object data) {
-        this.data = data;
-        this.pointer = null;
+public class Node<T> {
+    T isi;
+    Node<T> berikut;
+
+    Node(T isi) {
+        this.isi = isi;
     }
 }
